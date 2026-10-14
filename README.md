@@ -2,7 +2,7 @@
 <p align="left">
   <img src="https://img.shields.io/badge/Wirtschaftsinformatik-Student-green?style=flat-square" />
   <img src="https://img.shields.io/badge/Agentic_AI-Builder-purple?style=flat-square" />
-  <img src="https://img.shields.io/badge/Founder-BlackForest.Digital-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/Founder-CateAI-blue?style=flat-square" />
 </p>
 
 I'm a **Wirtschaftsinformatik (Business Information Systems) student** and the founder of CateAI and CoFounder of PegelAI — focused on **Agentic AI**: LLM-driven systems that don't just answer questions, but act — planning, tool use, and automation that create real business value.
