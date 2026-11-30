@@ -1,22 +1,22 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:f97316&height=180&section=header&text=Rene&fontSize=56&fontColor=ffffff&animation=fadeIn" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1200&color=F97316&center=true&vCenter=true&width=640&lines=AI+Researcher+at+LaertesAI;Founder+of+CateAI+%C2%B7+Co-Founder+of+PegelAI;LLMs+on+hardware+people+already+own;Rust+%C2%B7+Go+%C2%B7+Python+%C2%B7+TypeScript" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1200&color=F97316&center=true&vCenter=true&width=640&lines=AI+Researcher;Founder+of+LaertesAI+%C2%B7+Co-Founder+of+PegelAI;LLMs+on+hardware+people+already+own;Rust+%C2%B7+Go+%C2%B7+Python+%C2%B7+TypeScript" alt="Typing intro" />
 </p>
 
 # Hi, I'm Rene 👋
 
 <p align="left">
-  <img src="https://img.shields.io/badge/AI_Researcher-LaertesAI-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/AI-Researcher-orange?style=flat-square" />
   <img src="https://img.shields.io/badge/Wirtschaftsinformatik-Student-green?style=flat-square" />
-  <img src="https://img.shields.io/badge/Founder-CateAI-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/Founder-LaertesAI-blue?style=flat-square" />
   <img src="https://img.shields.io/badge/Co--Founder-PegelAI-purple?style=flat-square" />
   <img src="https://komarev.com/ghpvc/?username=potionodevil&color=orange&style=flat-square&label=Profile+views" />
 </p>
 
-I'm an **AI researcher at LaertesAI** and **Wirtschaftsinformatik (Business Information Systems) student** from the Black Forest.
+I'm an **AI researcher** and **Wirtschaftsinformatik (Business Information Systems) student** from the Black Forest.
 My research asks how large language models can run with fewer tokens, less memory and on hardware people already own.
-I founded **CateAI** and co-founded **PegelAI**, where that research turns into products.
+I founded **LaertesAI** (formerly CateAI) and co-founded **PegelAI**, where that research turns into products.
 
 ---
 
@@ -85,8 +85,7 @@ All prototypes are unpublished. Each repo marks every number as *measured* or *c
 
 ## 🌐 Connect
 
-- **Research**: LaertesAI
-- **Companies**: CateAI and PegelAI
+- **Companies**: LaertesAI and PegelAI
 - **Off the keyboard**: Exploring the Black Forest with my two dogs.
 
 *"Keep it simple, keep it fast, keep it clean."*
