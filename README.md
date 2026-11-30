@@ -1,20 +1,20 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:f97316&height=180&section=header&text=Rene&fontSize=56&fontColor=ffffff&animation=fadeIn" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1200&color=F97316&center=true&vCenter=true&width=640&lines=AI+Researcher;Founder+of+CateAI+%C2%B7+Co-Founder+of+PegelAI;LLMs+on+hardware+people+already+own;Rust+%C2%B7+Go+%C2%B7+Python+%C2%B7+TypeScript" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1200&color=F97316&center=true&vCenter=true&width=640&lines=AI+Researcher+at+LaertesAI;Founder+of+CateAI+%C2%B7+Co-Founder+of+PegelAI;LLMs+on+hardware+people+already+own;Rust+%C2%B7+Go+%C2%B7+Python+%C2%B7+TypeScript" alt="Typing intro" />
 </p>
 
 # Hi, I'm Rene 👋
 
 <p align="left">
-  <img src="https://img.shields.io/badge/AI-Researcher-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/AI_Researcher-LaertesAI-orange?style=flat-square" />
   <img src="https://img.shields.io/badge/Wirtschaftsinformatik-Student-green?style=flat-square" />
   <img src="https://img.shields.io/badge/Founder-CateAI-blue?style=flat-square" />
   <img src="https://img.shields.io/badge/Co--Founder-PegelAI-purple?style=flat-square" />
   <img src="https://komarev.com/ghpvc/?username=potionodevil&color=orange&style=flat-square&label=Profile+views" />
 </p>
 
-I'm an **AI researcher** and **Wirtschaftsinformatik (Business Information Systems) student** from the Black Forest.
+I'm an **AI researcher at LaertesAI** and **Wirtschaftsinformatik (Business Information Systems) student** from the Black Forest.
 My research asks how large language models can run with fewer tokens, less memory and on hardware people already own.
 I founded **CateAI** and co-founded **PegelAI**, where that research turns into products.
 
@@ -31,7 +31,6 @@ All prototypes are unpublished. Each repo marks every number as *measured* or *c
 | **[ScreenCodec](https://github.com/potionodevil/ScreenCodec-Prototype)** | How cheaply can an AI agent watch a screen? | 57 tokens per second versus 1,820 to 5,382 for an image stream. A 200k context lasts 59 minutes in place of 37 to 110 seconds. |
 | **[TSG-120T](https://github.com/potionodevil/GiantLLMCalc)** | Could a 120-trillion-parameter model run on a gaming PC? | The TSG design reaches 9.3 to 23 tokens/s on paper, reading 2.1 MB from the SSD per token. |
 | **[ROSA Hardware](https://github.com/potionodevil/Rosa-Calc)** | Can a single desktop run 1T-parameter MoE models? | Design B plus one RTX 5090 reaches 46 to 63 tokens/s at 32k context on paper. Design A failed its independent review and stays documented. |
-| **[Jitter](https://github.com/potionodevil/Jitter)** | Can inference load only the weights the current context needs? | Rust runtime with Just-in-Time Weight Injection: sparse neural clusters are mapped into memory on demand. |
 
 ---
 
@@ -86,6 +85,7 @@ All prototypes are unpublished. Each repo marks every number as *measured* or *c
 
 ## 🌐 Connect
 
+- **Research**: LaertesAI
 - **Companies**: CateAI and PegelAI
 - **Off the keyboard**: Exploring the Black Forest with my two dogs.
 
