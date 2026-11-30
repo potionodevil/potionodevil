@@ -70,7 +70,7 @@ All prototypes are unpublished. Each repo marks every number as *measured* or *c
 ## 📈 Stats
 
 <p align="center">
-  <img src="https://ghstats.dev/api/card?username=potionodevil&custom_title=Rene%27s+Stats" alt="GitHub Stats Card" />
+  <img src="https://github-readme-stats.vercel.app/api?username=potionodevil&custom_title=Rene%27s+Stats&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=f97316&icon_color=f97316&text_color=c9d1d9&rank_icon=github" alt="GitHub Stats Card" />
   <img src="https://streak-stats.demolab.com?user=potionodevil&theme=tokyonight&hide_border=true&background=0d1117&ring=f97316&fire=f97316&currStreakLabel=f97316" alt="GitHub streak" />
 </p>
 
