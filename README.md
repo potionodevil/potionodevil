@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:f97316&height=180&section=header&text=Rene&fontSize=56&fontColor=ffffff&animation=fadeIn" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1200&color=F97316&center=true&vCenter=true&width=640&lines=AI+Researcher;Founder+of+LaertesAI+%C2%B7+Co-Founder+of+PegelAI;LLMs+on+hardware+people+already+own;Rust+%C2%B7+Go+%C2%B7+Python+%C2%B7+TypeScript" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1200&color=F97316&center=true&vCenter=true&width=640&lines=AI+Researcher;Founder+of+LaertesAI;LLMs+on+hardware+people+already+own;Rust+%C2%B7+Go+%C2%B7+Python+%C2%B7+TypeScript" alt="Typing intro" />
 </p>
 
 # Hi, I'm Rene 👋
@@ -10,13 +10,12 @@
   <img src="https://img.shields.io/badge/AI-Researcher-orange?style=flat-square" />
   <img src="https://img.shields.io/badge/Wirtschaftsinformatik-Student-green?style=flat-square" />
   <img src="https://img.shields.io/badge/Founder-LaertesAI-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/Co--Founder-PegelAI-purple?style=flat-square" />
   <img src="https://komarev.com/ghpvc/?username=potionodevil&color=orange&style=flat-square&label=Profile+views" />
 </p>
 
 I'm an **AI researcher** and **Wirtschaftsinformatik (Business Information Systems) student** from the Black Forest.
 My research asks how large language models can run with fewer tokens, less memory and on hardware people already own.
-I founded **LaertesAI** (formerly CateAI) and co-founded **PegelAI**, where that research turns into products.
+I founded **LaertesAI**, where that research turns into products.
 
 ---
 
@@ -30,14 +29,12 @@ All prototypes are unpublished. Each repo marks every number as *measured* or *c
 | **[HörSchrift](https://github.com/potionodevil/HoerSchrift)** | Can text-only LLMs understand music, sounds and direction without audio training? | 92.0 % correct on 44 audio fact questions (58.0 % without input). One minute of audio encodes in 4.3 to 5.2 s on one CPU core. |
 | **[ScreenCodec](https://github.com/potionodevil/ScreenCodec-Prototype)** | How cheaply can an AI agent watch a screen? | 57 tokens per second versus 1,820 to 5,382 for an image stream. A 200k context lasts 59 minutes in place of 37 to 110 seconds. |
 | **[TSG-120T](https://github.com/potionodevil/GiantLLMCalc)** | Could a 120-trillion-parameter model run on a gaming PC? | The TSG design reaches 9.3 to 23 tokens/s on paper, reading 2.1 MB from the SSD per token. |
-| **[ROSA Hardware](https://github.com/potionodevil/Rosa-Calc)** | Can a single desktop run 1T-parameter MoE models? | Design B plus one RTX 5090 reaches 46 to 63 tokens/s at 32k context on paper. Design A failed its independent review and stays documented. |
 
 ---
 
 ## 🛠 Products & Tools
 
-- **[Cate](https://github.com/potionodevil/Cate)**: One window for all AI coding agents (Claude Code, Codex, OpenCode, Hermes). Shows who is working, done or waiting, plus a pixel cat on the desktop.
-- **[CateHunt](https://github.com/potionodevil/CateHunt)**: Local-first evidence gate for AI-generated code. Findings climb from E0 (hypothesis) to E4 (fix verified), running offline on Ollama.
+- **Laertes**: Local-first AI research and engineering platform by LaertesAI — turning efficient LLM research into practical tools on everyday hardware.
 - **[Haunted Repo](https://github.com/potionodevil/Kiroween---Haunted-Repo)**: Kiroween 2026 entry. Scans a repo, its history and dependencies, and shows leaked keys, vulnerable packages and unsafe code as creatures to banish.
 - **[KryptoPayment](https://github.com/potionodevil/KryptoPayment)**: Non-custodial payment gateway for BTC, LTC, ETH, SOL and XMR with a WooCommerce plugin.
 - **[LeadBot](https://github.com/potionodevil/LeadBot)**: Telegram bot that scrapes Google Maps and business directories, audits websites and sends qualified leads to Notion.
@@ -85,7 +82,7 @@ All prototypes are unpublished. Each repo marks every number as *measured* or *c
 
 ## 🌐 Connect
 
-- **Companies**: LaertesAI and PegelAI
+- **Company**: LaertesAI
 - **Off the keyboard**: Exploring the Black Forest with my two dogs.
 
 *"Keep it simple, keep it fast, keep it clean."*
